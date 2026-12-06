@@ -14,7 +14,7 @@ window.FRIGO = {
     "hasta": "2026-12-09"
   },
   "puntos": {
-    "prueba": true,
+    "prueba": false,
     "cadaPesos": 100,
     "multiplicador": [
       [
@@ -33,47 +33,47 @@ window.FRIGO = {
     "premios": [
       [
         "Palito de agua",
-        100
+        400
       ],
       [
         "Sanguchito",
-        150
+        600
       ],
       [
         "Palito bombón",
-        150
+        600
       ],
       [
         "Suizo",
-        250
+        1000
       ],
       [
         "5 palitos de agua",
-        350
+        1400
       ],
       [
         "1/4 kg de helado",
-        450
-      ],
-      [
-        "1/2 kg de helado",
-        750
-      ],
-      [
-        "1 kg de helado",
-        1300
-      ],
-      [
-        "Postre Camely",
-        1500
-      ],
-      [
-        "Torta helada",
         1800
       ],
       [
+        "1/2 kg de helado",
+        3000
+      ],
+      [
+        "1 kg de helado",
+        5200
+      ],
+      [
+        "Postre Camely",
+        6000
+      ],
+      [
+        "Torta helada",
+        7200
+      ],
+      [
         "Balde de 3 lts + 10 cucuruchos",
-        2500
+        10000
       ]
     ]
   }
